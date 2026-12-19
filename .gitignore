@@ -1,0 +1,20 @@
+# Documentation-only portfolio: ignore everything except the approved file set.
+*
+!/docs/
+!/docs/media/
+!/docs/metrics/
+!/.gitignore
+!/README.md
+!/CONTRIBUTIONS.md
+!/RIGHTS_AND_LICENSING.md
+!/THIRD_PARTY_NOTICES.md
+!/PUBLICATION_MANIFEST.json
+!/docs/EXPERIMENT_RESULTS.md
+!/docs/RESEARCH_METHODOLOGY.md
+!/docs/PUBLICATION_CHECKS.md
+!/docs/media/README.md
+!/docs/media/simulation-dashboard.jpg
+!/docs/media/ai-dashboard.jpg
+!/docs/media/training-results.png
+!/docs/metrics/recorded_metrics.json
+!/docs/metrics/training_history.csv

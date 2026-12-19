@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "recorded_date": "2026-11-22",
+  "publication_note": "Existing numerical records only; no new training or evaluation; no images or predictions distributed.",
+  "dataset": {
+    "name": "quality_review_v2",
+    "version": "f96de62aad8b506a726a08853b98595b0fa44069c3f626df34bd4b48bb582af5",
+    "splits": {
+      "train": {
+        "images": 1104,
+        "positives": 816,
+        "negatives": 288,
+        "small_boxes": 353,
+        "sources": {
+          "bird_vs_drone": 864,
+          "drone_uav": 240
+        }
+      },
+      "val": {
+        "images": 200,
+        "positives": 130,
+        "negatives": 70,
+        "small_boxes": 8,
+        "sources": {
+          "bird_vs_drone": 135,
+          "drone_uav": 65
+        }
+      },
+      "test": {
+        "images": 227,
+        "positives": 154,
+        "negatives": 73,
+        "small_boxes": 22,
+        "sources": {
+          "bird_vs_drone": 158,
+          "drone_uav": 69
+        }
+      }
+    },
+    "class_mapping": {
+      "0": "drone"
+    }
+  },
+  "checkpoints": {
+    "original": {
+      "publisher": "https://huggingface.co/sapoepsilon/yolov11s-drone-detector",
+      "sha256": "337390e1018eaf815474c02e172a224425095466d4a5cd2dbd11301b0aa01b78"
+    },
+    "finetuned": {
+      "sha256": "12b813f9bc0bc47086b7eeef02786ef1c9e98325dfe573d774822e442e8cca7e",
+      "best_epoch": 8
+    }
+  },
+  "training": {
+    "settings": {
+      "epochs": 10,
+      "imgsz": 416,
+      "batch": 2,
+      "workers": 0,
+      "device": "cpu",
+      "seed": 42,
+      "patience": 10,
+      "save": true,
+      "save_period": 1,
+      "plots": true,
+      "amp": false,
+      "cache": false
+    },
+    "cpu_threads": 2,
+    "hardware": "Intel Core i7-6500U",
+    "completed_epochs": 10,
+    "training_call_seconds": 7948.044052799999,
+    "worker_total_seconds": 8282.9207861,
+    "selection_basis": "Validation fitness only; checkpoint fixed before curated test comparison",
+    "optimizer": "AdamW, auto-selected initial lr 0.002",
+    "software_versions": {
+      "python": "3.12.14",
+      "torch": "2.15.0+cpu",
+      "ultralytics": "8.4.216"
+    }
+  },
+  "evaluation_protocol": {
+    "fixed_confidence": 0.35,
+    "fixed_matching_iou": 0.5,
+    "ap_confidence_floor": 0.001,
+    "image_size": 416,
+    "device": "cpu",
+    "small_box_area_fraction": 0.01,
+    "timing": "Batch-one warmed predict wall time, excludes file reads; includes preprocess/forward/postprocess; confidence floor .001; three warmups",
+    "holdout_limitations": "Curated holdout; complete source-session independence and independence from pretrained-model source imagery not established."
+  },
+  "results": {
+    "val": {
+      "original": {
+        "split": "val",
+        "image_size": 416,
+        "confidence": 0.35,
+        "standard_metrics": {
+          "metrics/precision(B)": 0.838760060588175,
+          "metrics/recall(B)": 0.8467153284671532,
+          "metrics/mAP50(B)": 0.8925040125180859,
+          "metrics/mAP50-95(B)": 0.5152644545186738,
+          "fitness": 0.5152644545186738
+        },
+        "fixed_confidence_metrics": {
+          "precision": 0.7352941176470589,
+          "recall": 0.9124087591240876,
+          "false_positives_on_negative_images": 38,
+          "negative_images_with_false_positives": 37,
+          "missed_drones": 12,
+          "ground_truth_drones": 137
+        },
+        "small_drone_metrics": {
+          "area_rule": "area < 1% of image",
+          "ground_truth": 8,
+          "missed": 5,
+          "recall": 0.375,
+          "AP50": 0.05939948202256623,
+          "AP50_95": 0.021811128089859258,
+          "definition": "101-point interpolated AP; detections matched to larger GT ignored"
+        },
+        "inference": {
+          "mean_latency_ms": 139.29295949994412,
+          "fps": 7.179113744082674,
+          "device": "cpu",
+          "warmup_frames": 3
+        },
+        "negative_image_count": 70
+      },
+      "finetuned": {
+        "split": "val",
+        "image_size": 416,
+        "confidence": 0.35,
+        "standard_metrics": {
+          "metrics/precision(B)": 0.82875662885805,
+          "metrics/recall(B)": 0.8394160583941606,
+          "metrics/mAP50(B)": 0.8719086664596822,
+          "metrics/mAP50-95(B)": 0.47123634891470684,
+          "fitness": 0.47123634891470684
+        },
+        "fixed_confidence_metrics": {
+          "precision": 0.9107142857142857,
+          "recall": 0.7445255474452555,
+          "false_positives_on_negative_images": 0,
+          "negative_images_with_false_positives": 0,
+          "missed_drones": 35,
+          "ground_truth_drones": 137
+        },
+        "small_drone_metrics": {
+          "area_rule": "area < 1% of image",
+          "ground_truth": 8,
+          "missed": 8,
+          "recall": 0.0,
+          "AP50": 0.021781223445391785,
+          "AP50_95": 0.007858875081308113,
+          "definition": "101-point interpolated AP; detections matched to larger GT ignored"
+        },
+        "inference": {
+          "mean_latency_ms": 134.95799749995967,
+          "fps": 7.409712788605201,
+          "device": "cpu",
+          "warmup_frames": 3
+        },
+        "negative_image_count": 70
+      }
+    },
+    "test": {
+      "original": {
+        "split": "test",
+        "image_size": 416,
+        "confidence": 0.35,
+        "standard_metrics": {
+          "metrics/precision(B)": 0.8696838809766548,
+          "metrics/recall(B)": 0.9433962264150944,
+          "metrics/mAP50(B)": 0.9493413635058171,
+          "metrics/mAP50-95(B)": 0.46130684264251354,
+          "fitness": 0.46130684264251354
+        },
+        "fixed_confidence_metrics": {
+          "precision": 0.8850574712643678,
+          "recall": 0.9685534591194969,
+          "false_positives_on_negative_images": 17,
+          "negative_images_with_false_positives": 17,
+          "missed_drones": 5,
+          "ground_truth_drones": 159
+        },
+        "small_drone_metrics": {
+          "area_rule": "area < 1% of image",
+          "ground_truth": 22,
+          "missed": 3,
+          "recall": 0.8636363636363636,
+          "AP50": 0.5088579134411138,
+          "AP50_95": 0.14316459260670472,
+          "definition": "101-point interpolated AP; detections matched to larger GT ignored"
+        },
+        "inference": {
+          "mean_latency_ms": 135.94903612334298,
+          "fps": 7.355697609306523,
+          "device": "cpu",
+          "warmup_frames": 3
+        },
+        "negative_image_count": 73
+      },
+      "finetuned": {
+        "split": "test",
+        "image_size": 416,
+        "confidence": 0.35,
+        "standard_metrics": {
+          "metrics/precision(B)": 0.8042438666258739,
+          "metrics/recall(B)": 0.8785329029175091,
+          "metrics/mAP50(B)": 0.8965453456326367,
+          "metrics/mAP50-95(B)": 0.49900306705249664,
+          "fitness": 0.49900306705249664
+        },
+        "fixed_confidence_metrics": {
+          "precision": 0.9274193548387096,
+          "recall": 0.7232704402515723,
+          "false_positives_on_negative_images": 0,
+          "negative_images_with_false_positives": 0,
+          "missed_drones": 44,
+          "ground_truth_drones": 159
+        },
+        "small_drone_metrics": {
+          "area_rule": "area < 1% of image",
+          "ground_truth": 22,
+          "missed": 17,
+          "recall": 0.22727272727272727,
+          "AP50": 0.3860485588019123,
+          "AP50_95": 0.13170305754373424,
+          "definition": "101-point interpolated AP; detections matched to larger GT ignored"
+        },
+        "inference": {
+          "mean_latency_ms": 131.20451233481668,
+          "fps": 7.62168908831528,
+          "device": "cpu",
+          "warmup_frames": 3
+        },
+        "negative_image_count": 73
+      }
+    }
+  }
+}

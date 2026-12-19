@@ -1,0 +1,125 @@
+{
+  "schema_version": 2,
+  "project": "SYN",
+  "scope": "Research documentation portfolio; no operational software",
+  "author": "Anisa Morina",
+  "software_development": "Sole developer, AI-assisted",
+  "publication_authorized": true,
+  "blanket_project_license": null,
+  "rights_statement": "RIGHTS_AND_LICENSING.md",
+  "included_paths": [
+    ".gitignore",
+    "CONTRIBUTIONS.md",
+    "PUBLICATION_MANIFEST.json",
+    "README.md",
+    "RIGHTS_AND_LICENSING.md",
+    "THIRD_PARTY_NOTICES.md",
+    "docs/EXPERIMENT_RESULTS.md",
+    "docs/PUBLICATION_CHECKS.md",
+    "docs/RESEARCH_METHODOLOGY.md",
+    "docs/media/README.md",
+    "docs/media/ai-dashboard.jpg",
+    "docs/media/simulation-dashboard.jpg",
+    "docs/media/training-results.png",
+    "docs/metrics/recorded_metrics.json",
+    "docs/metrics/training_history.csv"
+  ],
+  "self_hash_note": "Manifest is allowlisted, not self-hashed.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 530,
+      "sha256": "358b658ca7933839d3ffb535534256622e3daa498aeaae5138fc1c8129c8a413",
+      "origin": "Documentation-only portfolio material",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "CONTRIBUTIONS.md",
+      "bytes": 1194,
+      "sha256": "ec5c2c752a5ee7b34571d4653d000b3be440f39a051d456536ed36ea7b18e980",
+      "origin": "Documentation-only portfolio material",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4909,
+      "sha256": "5330f9b6bf69ccf3596a2e4ac25a5756b21bdd9d76df4c5dd33cc5a6a7280400",
+      "origin": "Documentation-only portfolio material",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "RIGHTS_AND_LICENSING.md",
+      "bytes": 3329,
+      "sha256": "891420dfbdb46802428553e86d93e8b39002a9c8f51587a13be5701611b4c624",
+      "origin": "Documentation-only portfolio material",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 4666,
+      "sha256": "65b7c528f1806dfc1e36c023abf2592c8a7b9b38315119439878bc3516ff0103",
+      "origin": "Documentation-only portfolio material",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "docs/EXPERIMENT_RESULTS.md",
+      "bytes": 11197,
+      "sha256": "64c5062fdde88f98d245ee9dd8b7e9ead18d533c43c49bb23f70203cb1c6e1db",
+      "origin": "Documentation-only portfolio material",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "docs/PUBLICATION_CHECKS.md",
+      "bytes": 3329,
+      "sha256": "42ec3727f5593c5f76f509965883ba7379a8beec701678f94340e63c44f90ff3",
+      "origin": "Documentation-only portfolio material",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "docs/RESEARCH_METHODOLOGY.md",
+      "bytes": 3334,
+      "sha256": "244fa81b6f9363b04d6ad9482e713e921b153a27a55102bf8c1cd81ff7c05628",
+      "origin": "Documentation-only portfolio material",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "docs/media/README.md",
+      "bytes": 2040,
+      "sha256": "a6014a55d9e57eeff037cd052aaf50abe90b9ad899d93ece61a0e54508070879",
+      "origin": "Documentation-only portfolio material",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "docs/media/ai-dashboard.jpg",
+      "bytes": 158868,
+      "sha256": "ea42259b5be45c0d15438429c0a91b76883442335a1031fb0d1941d14703a52d",
+      "origin": "Existing archived illustration; see media provenance"
+    },
+    {
+      "path": "docs/media/simulation-dashboard.jpg",
+      "bytes": 84602,
+      "sha256": "368d0209f91bb850d9ef6a4ebc7d49f950f268d65bcf410b9f7568b6ef95e79e",
+      "origin": "Existing archived illustration; see media provenance"
+    },
+    {
+      "path": "docs/media/training-results.png",
+      "bytes": 306176,
+      "sha256": "1796f81b002fec4731107f1d173f0bfe5c79c5a81ca6912b20590ad448244337",
+      "origin": "Existing archived illustration; see media provenance"
+    },
+    {
+      "path": "docs/metrics/recorded_metrics.json",
+      "bytes": 7755,
+      "sha256": "f7586b7ecc296ba0ba1270767aa18218da21dfcbe52f614eff07674c61f289f7",
+      "origin": "Sanitized existing recorded numerical research evidence",
+      "text_format": "UTF-8, LF"
+    },
+    {
+      "path": "docs/metrics/training_history.csv",
+      "bytes": 1365,
+      "sha256": "1731fa73e0f4ef2484c59becede4bcaa3ba9e5bc79a8442c6e25e14cfb8762f3",
+      "origin": "Sanitized existing recorded numerical research evidence",
+      "text_format": "UTF-8, LF"
+    }
+  ]
+}
